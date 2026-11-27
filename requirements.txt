@@ -8,3 +8,4 @@ platformio
 pyyaml
 esptool==5.3.0
 bitstring<5
+ecdsa
